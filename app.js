@@ -7,8 +7,8 @@ let context;
 //bird 
 let birdWidth = 34;
 let birdHeight = 24;
-let birdX = boardWidth/8;
-let birdY = boardHeight/2;
+let birdX = boardWidth / 8;
+let birdY = boardHeight / 2;
 let birdImg;
 
 let bird = {
@@ -68,10 +68,12 @@ window.onload = function() {
 
     requestAnimationFrame(update);
     setInterval(placePipes,2000);
-    buttonEl.addEventListener("click", moveBird);
-    document.addEventListener("keydown", moveBird);
-    document.addEventListener("touchscreen", moveBird);
 
+    if (buttonEl) {
+        buttonEl.addEventListener("click", moveBird);
+    }
+    document.addEventListener("keydown", moveBird);
+    document.addEventListener("touchstart", moveBird, { passive: false }); 
 }
 
 
@@ -132,9 +134,9 @@ function placePipes() {
         return;
     }
 
-    let randomPipeY = pipeY - pipeHeight/4 - Math.random() * (pipeHeight/2);
+    let randomPipeY = pipeY - pipeHeight / 4 - Math.random() * (pipeHeight / 2);
 
-    let openingSpace = board.height/3;
+    let openingSpace = board.height / 3;
 
     let topPipe = {
         img : topPipeImg,
@@ -159,14 +161,14 @@ function placePipes() {
 
 
 function moveBird(e) {
-    if (e.code == "Space" || e.code == "ArrowUp" || e.code == "touchscreen") {
-        velocityY = -6;
+    if (e.type === "touchstart") {
+        e.preventDefault(); 
     }
 
-    if (buttonEl) {
+    if (e.code === "Space" || e.code === "ArrowUp" || e.type === "touchstart" || e.type === "click") {
         velocityY = -6;
 
-        //reset game 
+        //reset game
         if (gameOver) {
             bird.y = birdY;
             pipeArr = [];
