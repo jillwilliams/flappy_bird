@@ -119,7 +119,7 @@ function update() {
 
     //add score
     context.fillStyle = "white";
-    context.font = "40px Iceland";
+    context.font = "30px Iceland";
     context.fillText(score, 20, 45);
 
     if (gameOver) {

@@ -16,12 +16,12 @@ body {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    margin: 30px auto;
+    margin: 50px auto;
     aspect-ratio: 360/640;
     width: 100vw;
     height: auto;
-    max-height: 100dvh;
-    max-width: calc(100dvh * (360 / 640));
+    max-height: 90dvh;
+    max-width: calc(90dvh * (360 / 640));
     display: block;
     image-rendering: pixelated;
 }
@@ -29,7 +29,6 @@ body {
 .container {
     width: 100%;
     height: fit-content;
-    
 }
 
 /* text: title */
@@ -37,19 +36,19 @@ body {
     color: green;
     text-shadow: 1px 1px 1px black;
     margin-top: 30px;
-    font-size: 40px;
+    font-size: 70px;
 } 
 
 .header h2 {
-    font-size: 35px;
+    font-size: 65px;
 }
 
 .header h3 {
-    font-size: 34px;
+    font-size: 65px;
 }
 
 /* button to fly the birdie */
-#fly-birdie {
+/* #fly-birdie {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -67,7 +66,7 @@ body {
 
 #fly-birdie:hover {
     scale: 1.05;
-}
+} */
 
 html, body {
     width: 100%;
