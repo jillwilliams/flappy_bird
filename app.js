@@ -24,6 +24,7 @@ let pipeWidth = 64;
 let pipeHeight = 512;
 let pipeX = boardWidth;
 let pipeY = 0;
+
 let topPipeImg;
 let bottomPipeImg;
 
@@ -68,6 +69,9 @@ window.onload = function() {
     requestAnimationFrame(update);
     setInterval(placePipes,2000);
     buttonEl.addEventListener("click", moveBird);
+    document.addEventListener("keydown", moveBird);
+    document.addEventListener("touchscreen", moveBird);
+
 }
 
 
@@ -155,7 +159,10 @@ function placePipes() {
 
 
 function moveBird(e) {
-    
+    if (e.code == "Space" || e.code == "ArrowUp" || e.code == "touchscreen") {
+        velocityY = -6;
+    }
+
     if (buttonEl) {
         velocityY = -6;
 
