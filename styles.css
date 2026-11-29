@@ -13,13 +13,27 @@ body {
     margin-top: 30px;
 }
 
+.container {
+    width: 100%;
+    height: fit-content;
+    border: 2px solid red;
+}
+
 /* text: title */
 .header h1 {
     color: green;
     text-shadow: 1px 1px 1px black;
     margin-top: 30px;
-    font-size: 50px;
+    font-size: 40px;
 } 
+
+.header h2 {
+    font-size: 35px;
+}
+
+.header h3 {
+    font-size: 34px;
+}
 
 /* button to fly the birdie */
 #fly-birdie {
@@ -42,3 +56,7 @@ body {
     scale: 1.05;
 }
 
+@media screen and (max-width: 768px){
+    
+
+}
