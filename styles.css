@@ -16,7 +16,7 @@ body {
 .container {
     width: 100%;
     height: fit-content;
-    border: 2px solid red;
+    
 }
 
 /* text: title */
@@ -56,7 +56,13 @@ body {
     scale: 1.05;
 }
 
-@media screen and (max-width: 768px){
-    
-
+html, body, #game-canvas {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Prevents scrolling/bouncing */
+    touch-action: none; /* Disables pinch-zoom and panning */
+    user-select: none; /* Prevents highlighting text/elements on long press */
+    -webkit-user-select: none;
 }
