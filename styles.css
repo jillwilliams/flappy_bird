@@ -20,8 +20,8 @@ body {
     aspect-ratio: 360/640;
     width: 100vw;
     height: auto;
-    max-height: 90dvh;
-    max-width: calc(90dvh * (360 / 640));
+    max-height: 80dvh;
+    max-width: calc(80dvh * (360 / 640));
     display: block;
     image-rendering: pixelated;
 }
