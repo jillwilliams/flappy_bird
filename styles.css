@@ -11,6 +11,24 @@ body {
     text-align: center;
 }
 
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; 
+    touch-action: manipulation; 
+    user-select: none; 
+    -webkit-user-select: none;
+    overscroll-behavior: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    height: fit-content;
+}
+
 #board {
     background-image: url("./images/background1.png");
     background-repeat: no-repeat;
@@ -26,12 +44,8 @@ body {
     image-rendering: pixelated;
 }
 
-.container {
-    width: 100%;
-    height: fit-content;
-}
 
-/* text: title */
+/* text: flappy bird */
 .header h1 {
     color: green;
     text-shadow: 1px 1px 1px black;
@@ -39,45 +53,275 @@ body {
     font-size: 70px;
 } 
 
+/* fly the bird through the pipes */
 .header h2 {
     font-size: 65px;
 }
 
+/* tap the screen to begin */
 .header h3 {
     font-size: 65px;
 }
 
-/* button to fly the birdie */
-/* #fly-birdie {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: inherit;
-    width: 200px;
-    height: 100px;
-    border-radius: 20px;
-    font-size: 40px;
-    background-color: green;
-    border: 2px solid black;
-    color: white;
-    margin: 40px auto;
-    text-shadow: 1px 1px 1px black;
+/* =================================== */
+/* ipad pro 13 */
+@media screen and (max-width: 1032px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 50px auto;
+        aspect-ratio: 360/640;
+        width: 100vw;
+        height: auto;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 60px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 55px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 55px;
+    }
 }
 
-#fly-birdie:hover {
-    scale: 1.05;
-} */
+/* ===================================== */
+/* ipad mini */
+@media screen and (max-width: 768px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 50px auto;
+        aspect-ratio: 360/640;
+        width: 100vw;
+        height: auto;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 40px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 35px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 35px;
+    }
+}
 
-html, body {
-    width: 100%;
-    height: 100%;
-    overflow: hidden; /* Prevents scrolling/bouncing */
-    touch-action: manipulation; /* Disables pinch-zoom and panning */
-    user-select: none; /* Prevents highlighting text/elements on long press */
-    -webkit-user-select: none;
-    overscroll-behavior: none;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+/* ==================================== */
+/* iphone 16 pro max  */
+@media screen and (max-width: 440px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 20px auto;
+        aspect-ratio: 360/640;
+        width: 80vw;
+        height: 550px;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    .container {
+        width: 100%;
+        height: 850px;
+        margin-top: -100px;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 30px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 25px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 25px;
+    }
+}
 
+/* ==================================== */
+/* pixel 9  */
+@media screen and (max-width: 412px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 40px auto;
+        aspect-ratio: 360/640;
+        width: 80vw;
+        height: 650px;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    .container {
+        width: 100%;
+        height: 850px;
+        margin-top: -100px;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 30px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 25px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 25px;
+    }
+}
+
+/* ========================================= */
+/* iphone16 */
+@media screen and (max-width: 393px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 30px auto;
+        aspect-ratio: 360/640;
+        width: 80vw;
+        height: 700px;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    .container {
+        width: 100%;
+        height: 850px;
+        margin-top: -20px;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 30px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 25px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 25px;
+    }
+}
+
+/* ======================================= */
+/* iphone se */
+@media screen and (max-width: 375px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 20px auto;
+        aspect-ratio: 360/640;
+        width: 80vw;
+        height: 700px;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    .container {
+        width: 100%;
+        height: 850px;
+        margin-top: 140px;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 30px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 25px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 25px;
+    }
+}
+
+/* ======================================= */
+/* samsung galaxy */
+@media screen and (max-width: 360px) {
+    #board {
+        background-image: url("./images/background1.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        margin: 20px auto;
+        aspect-ratio: 360/640;
+        width: 80vw;
+        height: 700px;
+        max-height: 80dvh;
+        max-width: calc(80dvh * (360 / 640));
+        display: block;
+        image-rendering: pixelated;
+    }
+    .container {
+        width: 100%;
+        height: 850px;
+        margin-top: 30px;
+    }
+    /* text: title: flappy bird */
+    .header h1 {
+        color: green;
+        text-shadow: 1px 1px 1px black;
+        margin-top: 30px;
+        font-size: 30px;
+    } 
+    /* fly the bird through the pipes */
+    .header h2 {
+        font-size: 25px;
+    }
+    /* tap the screen to begin */
+    .header h3 {
+        font-size: 25px;
+    }
 }
